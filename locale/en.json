@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Shake a Lot",
+    "description": "Shake a lot before you commit to anything — ask about releases, love, career, study or health. One draw per day, reset at midnight. The tube icon in the session header opens the full-screen stage directly: before you draw, pick a direction at the top and press Draw; afterwards the button reads OK and the reading shows up. Once drawn, the same icon opens the result. Draws use crypto.getRandomValues (falling back to Math.random) and never touch the network; the record lives only in the current tab's sessionStorage."
+  }
+}

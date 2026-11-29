@@ -1,0 +1,43 @@
+{
+  "name": "dsh-divination",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "摇个签：发布前先摇一签，五个方向、一天一签。英文名 Shake a Lot.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/16bh/dsh-divination.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "divination",
+    "fun"
+  ]
+}
