@@ -1,6 +1,6 @@
 {
   "name": "dsh-divination",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "摇个签：发布前先摇一签，五个方向、一天一签。英文名 Shake a Lot.",
   "exports": {
